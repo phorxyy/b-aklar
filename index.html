@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bıçak Rehberi</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#111;
+    color:white;
+}
+
+header{
+    background:#000;
+    padding:15px;
+    text-align:center;
+    font-size:24px;
+    font-weight:bold;
+}
+
+nav{
+    background:#222;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    padding:10px;
+}
+
+nav button{
+    margin:5px;
+    padding:10px 15px;
+    background:#333;
+    border:none;
+    color:white;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+nav button:hover{
+    background:red;
+}
+
+.section{
+    display:none;
+    padding:30px;
+    max-width:1000px;
+    margin:auto;
+}
+
+.section img{
+    width:100%;
+    max-width:500px;
+    display:block;
+    margin:auto;
+    border-radius:10px;
+}
+
+h2{
+    text-align:center;
+    margin-top:20px;
+}
+
+.active{
+    display:block;
+}
+</style>
+
+</head>
+<body>
+
+<header>Profesyonel Mutfak Bıçak Rehberi</header>
+
+<nav>
+<button onclick="show('chef')">Alman Şef</button>
+<button onclick="show('santoku')">Santoku</button>
+<button onclick="show('gyuto')">Gyuto</button>
+<button onclick="show('nakiri')">Nakiri</button>
+<button onclick="show('petty')">Petty</button>
+<button onclick="show('cleaver')">Satır</button>
+<button onclick="show('fillet')">Fileto</button>
+<button onclick="show('bread')">Ekmek</button>
+<button onclick="show('boning')">Sıyırma</button>
+<button onclick="show('utility')">Utility</button>
+</nav>
+
+<!-- Alman Şef -->
+<div id="chef" class="section active">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/36/Chef%27s_knife.jpg">
+<h2>Alman Tipi Şef Bıçağı</h2>
+<p><b>Kullanım Alanı:</b> Genel amaçlı doğrama, et, sebze, ot.</p>
+<p><b>Ağırlık:</b> Orta - Ağır</p>
+<p><b>Tutuş:</b> Pinch grip önerilir (baş ve işaret parmağı bıçak kökünde)</p>
+<p><b>Artıları:</b> Dayanıklı, güçlü, kemik yakınında çalışabilir.</p>
+<p><b>Eksileri:</b> Japon bıçaklara göre daha ağırdır.</p>
+</div>
+
+<!-- Santoku -->
+<div id="santoku" class="section">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/59/Santoku.jpg">
+<h2>Santoku</h2>
+<p><b>Kullanım:</b> Sebze, balık, et.</p>
+<p><b>Ağırlık:</b> Hafif - Orta</p>
+<p><b>Tutuş:</b> İleri geri değil yukarı aşağı kesim.</p>
+<p><b>Artıları:</b> Hafif, hızlı kesim.</p>
+<p><b>Eksileri:</b> Ucu delme için uygun değil.</p>
+</div>
+
+<!-- Gyuto -->
+<div id="gyuto" class="section">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/19/Gyuto_knife.jpg">
+<h2>Gyuto</h2>
+<p><b>Kullanım:</b> Japon şef bıçağı, çok amaçlı.</p>
+<p><b>Ağırlık:</b> Hafif</p>
+<p><b>Tutuş:</b> Hassas kesimler için idealdir.</p>
+<p><b>Artıları:</b> Çok keskin olur.</p>
+<p><b>Eksileri:</b> Darbelere hassas.</p>
+</div>
+
+<!-- Nakiri -->
+<div id="nakiri" class="section">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Nakiri.jpg">
+<h2>Nakiri</h2>
+<p><b>Kullanım:</b> Sebze doğrama.</p>
+<p><b>Ağırlık:</b> Hafif</p>
+<p><b>Artıları:</b> Düz kesim sağlar.</p>
+<p><b>Eksileri:</b> Et için uygun değil.</p>
+</div>
+
+<!-- Petty -->
+<div id="petty" class="section">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Petty_knife.jpg">
+<h2>Petty</h2>
+<p><b>Kullanım:</b> Küçük işler, meyve.</p>
+<p><b>Ağırlık:</b> Çok hafif</p>
+</div>
+
+<!-- Satır -->
+<div id="cleaver" class="section">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/14/Chinese_cleaver.jpg">
+<h2>Satır</h2>
+<p><b>Kullanım:</b> Kemik, büyük parçalar.</p>
+<p><b>Ağırlık:</b> Ağır</p>
+</div>
+
+<!-- Fileto -->
+<div id="fillet" class="section">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Fillet_knife.jpg">
+<h2>Fileto Bıçağı</h2>
+<p><b>Kullanım:</b> Balık temizleme.</p>
+<p><b>Özellik:</b> Esnek yapı.</p>
+</div>
+
+<!-- Ekmek -->
+<div id="bread" class="section">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8e/Bread_knife.jpg">
+<h2>Ekmek Bıçağı</h2>
+<p><b>Kullanım:</b> Tırtıklı yapı sayesinde ekmek.</p>
+</div>
+
+<!-- Sıyırma -->
+<div id="boning" class="section">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/28/Boning_knife.jpg">
+<h2>Sıyırma Bıçağı</h2>
+<p><b>Kullanım:</b> Et kemikten ayırma.</p>
+</div>
+
+<!-- Utility -->
+<div id="utility" class="section">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/02/Utility_knife.jpg">
+<h2>Utility</h2>
+<p><b>Kullanım:</b> Orta boy genel işler.</p>
+</div>
+
+<script>
+function show(id){
+    var sections=document.querySelectorAll('.section');
+    sections.forEach(function(sec){
+        sec.classList.remove('active');
+    });
+    document.getElementById(id).classList.add('active');
+}
+</script>
+
+</body>
+</html>
